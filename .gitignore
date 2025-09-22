@@ -1,0 +1,11 @@
+dataset/
+data/
+
+wandb/
+
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+env/
